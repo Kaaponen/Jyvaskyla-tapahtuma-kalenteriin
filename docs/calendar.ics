@@ -9,12 +9,12 @@ X-WR-CALNAME:Jyväskylän Tapahtumat
 X-WR-TIMEZONE:Europe/Helsinki
 BEGIN:VEVENT
 SUMMARY:📅 Keski-Suomen tapahtumat
-DTSTAMP:20261226T223051Z
-UID:4095623905362898465@jyvaskyla-events.github.io
+DTSTAMP:20261227T020401Z
+UID:8644122517019454534@jyvaskyla-events.github.io
 DESCRIPTION:Kesäisiä tunnelmia Jyväskylästä ja Keski-Suomesta.\n\n
  📍 Jyväskylä\n🔗 Lähde: Jyväskylän tapahtumat\n🌐 Lisätietoja:
-  https://visitjyvaskyla.fi/rallyfinland/\n\n📅 Kalenteri päivitetty: 26
- .12.2026 22:30
+  https://visitjyvaskyla.fi/rallyfinland/\n\n📅 Kalenteri päivitetty: 27
+ .12.2026 02:04
 LOCATION:Jyväskylä
 URL:https://visitjyvaskyla.fi/rallyfinland/
 END:VEVENT
